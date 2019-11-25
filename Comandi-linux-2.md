@@ -53,10 +53,10 @@ serve a far visulaizzare il funzionamento del comando
 ### -R 
  applica l'output in modalità ricorsiva 
 
-### Shell script =
+### Shell script 
  linguaggio di programmazione Linux, tramite il terminale(interprete dei comandi)
 
-### 2 tipi di comandi:
+### 2 tipi di comandi
  -comandi esterni(fatti da noi)
  -comandi interni(già presenti)
 
