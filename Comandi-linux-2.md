@@ -51,6 +51,11 @@ serve a far visulaizzare il funzionamento del comando
  lista completa
 
 ### -R 
- applioca l'output in modalità ricorsiva 
+ applica l'output in modalità ricorsiva 
 
+### Shell script = linguaggio di programmazione Linux, tramite il terminale(interprete dei comandi)
+
+### 2 tipi di comandi:
+ -comandi esterni(fatti da noi)
+ -comandi interni(già presenti)
 
