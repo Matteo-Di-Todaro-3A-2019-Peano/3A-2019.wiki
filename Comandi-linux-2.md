@@ -60,3 +60,27 @@ serve a far visulaizzare il funzionamento del comando
  -comandi esterni(fatti da noi)
  -comandi interni(già presenti)
 
+### shell script
+linguaggio di programmaziomne linux, tramite il terminale (interprete dei comandi)
+
+### 2 tipi di comandi:
+-comandi intermi (già presenti)
+-comandi esterni (creati dall'utente)
+
+### ciclo for
+For Nome in "Mario Bianchi" Rossi
+do
+echo $Nome
+
+(verra visualizzato:
+
+Nome Mario Bianchi
+
+Nome Rossi
+
+)
+
+Done
+
+(sul teminale)Source Nome.sh
+
