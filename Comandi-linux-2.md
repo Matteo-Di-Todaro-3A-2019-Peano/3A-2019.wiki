@@ -84,3 +84,19 @@ Done
 
 (sul teminale)Source Nome.sh
 
+****figlet****
+
+scrivere con caratteri giganti
+
+****ifconfig****
+
+mostra l'indirizzo IP
+
+****connessione server client****
+
+da server:
+       nc -l -p (numero stanza)
+
+da client:
+       nc (numero IP) (numero stanza)
+
