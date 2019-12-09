@@ -95,8 +95,10 @@ mostra l'indirizzo IP
 ### connessione server client
 
 da server:
-       nc -l -p (numero stanza)
+      
+         nc -l -p (numero stanza)
 
 da client:
-       nc (numero IP) (numero stanza)
+       
+         nc (numero IP) (numero stanza)
 
