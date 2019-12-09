@@ -84,15 +84,15 @@ Done
 
 (sul teminale)Source Nome.sh
 
-###figlet
+### figlet
 
 scrivere con caratteri giganti
 
-###ifconfig
+### ifconfig
 
 mostra l'indirizzo IP
 
-###connessione server client
+### connessione server client
 
 da server:
        nc -l -p (numero stanza)
